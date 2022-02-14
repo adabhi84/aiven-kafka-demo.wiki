@@ -46,6 +46,15 @@ Now we have created the managed kafka service on aiven platform which is ready t
 1. Select Grafana as the service type,Service provider,Region,Service Plan and then provide the service name and then click on create service.
 ![image](https://user-images.githubusercontent.com/99628441/153833980-f96be327-3a48-41e8-b9b6-7ff9ed28c730.png)
 
+## Metrics integration from kafka to InfluxDB to Grafana
+1. Go to your kafka service and then go to Metrics tab and then click on Enable Metrics Integration.
+![image](https://user-images.githubusercontent.com/99628441/153835119-5cf09a9b-e4d6-4832-918f-2991c83a204e.png)
+2. Click on New Service and Select New Influx service from dropdown. Click Continue.
+![image](https://user-images.githubusercontent.com/99628441/153835360-782aaaac-7d00-452b-9c82-d1f66c600da4.png)
+3. Select Service provider,Region,Service Plan and then provide the service name and then click on create and enable.
+
+
+
 
 
 
