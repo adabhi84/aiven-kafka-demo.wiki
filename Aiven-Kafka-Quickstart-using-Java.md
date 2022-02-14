@@ -14,3 +14,6 @@ Create a new Aiven for Apache Kafka service:
 ![image](https://user-images.githubusercontent.com/99628441/153812121-5a26417c-3f5f-42d3-9d57-b555068d993c.png)
 5. Click Create Service under the summary on the right side of the console. This brings you back to the Services view. Your new service is listed with a status indicator to show that it is being created.
 ![image](https://user-images.githubusercontent.com/99628441/153812223-3430a4a6-aa76-40fc-a980-31a6f50ad7b9.png)
+6. While your service is being built, you can visit the Service overview page and see the status change from REBUILDING to RUNNING.
+![image](https://user-images.githubusercontent.com/99628441/153812496-1618080d-583d-4f9c-aaf8-ea3587f3165a.png)
+
