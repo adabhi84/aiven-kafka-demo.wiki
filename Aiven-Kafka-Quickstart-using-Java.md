@@ -1,4 +1,9 @@
-This tutorial walk through steps by steps to use Aiven Kafka managed services  and How to set up a producer and consumer in Java to test your Aiven for Apache Kafka service.
+# This tutorial walk through steps by steps to use Aiven Kafka managed services.
+
+### 1. Set up Aiven for Apache Kafka Managed Services
+### 2. Write a Java Client to produce and consume messages to/from topic.
+### 3. Integrations from Kafka => InfluxDB => Grafana.
+### 4. Metrics and Monitoring of Aiven Apache Kafka Services
 
 # Getting Started
 Aiven services are managed in the [Aiven web console](https://console.aiven.io/) . When you first log in to the console with your email address and password, you will see the Services view, which shows you all the services in the currently selected project.
