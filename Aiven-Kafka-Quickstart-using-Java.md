@@ -40,8 +40,10 @@ Now we have created the managed kafka service on aiven platform which is ready t
 4. Navigate to your kafka service and then go to topics tab.
 5. Go and click on **Apache Kafka Rest**(First Menu Item) for your topic from topics list.
 ![image](https://user-images.githubusercontent.com/99628441/153816990-077b8158-c9aa-470d-aa83-4bb6f2ae96b9.png)
-6. Now filter the messages by filter criteria. Change the format from binary to json,max bytes size to 1024 and click on Fetch Messages button.
+6. Now filter the messages by filter criteria. Change the format from binary to json,Max Byte to 1024 and click on Fetch Messages button. In this example we are using specific filter criteria but you can use any filter criteria depends on your use case.
 ![image](https://user-images.githubusercontent.com/99628441/153818891-eba3438b-34d1-4109-82a2-14e4d45b7835.png)
+7. Now we can see that message has been published which we can view from aiven web console.
+![image](https://user-images.githubusercontent.com/99628441/153819275-83037f9f-6aa2-4c6f-8736-d5a6eea4a2a8.png)
 
 
 
