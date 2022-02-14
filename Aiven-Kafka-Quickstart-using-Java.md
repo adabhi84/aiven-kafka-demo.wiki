@@ -41,6 +41,10 @@ Now we have created the managed kafka service on aiven platform which is ready t
 4. Once the above program has been run, it would have consumed the published json message from kafka topic.
 ![image](https://user-images.githubusercontent.com/99628441/153831386-f0e7b14c-0763-49e5-8db7-9efb003c9c5a.png)
 
+## Integrations and Observability
+## Create a new Aiven Grafana Service for observability and metrics monitoring.
+1. Select Grafana as the service type,Service provider,Region,Service Plan and then provide the service name and then click on create service.
+![image](https://user-images.githubusercontent.com/99628441/153833980-f96be327-3a48-41e8-b9b6-7ff9ed28c730.png)
 
 
 
