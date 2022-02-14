@@ -38,6 +38,9 @@ Now we have created the managed kafka service on aiven platform which is ready t
 ![image](https://user-images.githubusercontent.com/99628441/153826390-573ed279-bebf-44d9-a099-7e476ee012f0.png)
 3. Create and run the [Consumer program](https://github.com/adabhi84/aiven-kafka-demo/blob/main/Consumer.java) using SSL authentication which will consume the json messages from topic and dump the details to console.
 ![image](https://user-images.githubusercontent.com/99628441/153831097-6572d132-fd77-452f-8d31-22a39c6d1353.png)
+4. Once the above program has been run, it would have consumed the published json message from kafka topic.
+![image](https://user-images.githubusercontent.com/99628441/153831386-f0e7b14c-0763-49e5-8db7-9efb003c9c5a.png)
+
 
 
 
