@@ -33,6 +33,7 @@ Now we have created the managed kafka service on aiven platform which is ready t
 
 **Steps:**
 1. Create and run the producer program using SSL authentication which will publish the json messages to topic.
+
 `package com.aiven.kafka.publisher;
 
 import com.google.gson.Gson;
