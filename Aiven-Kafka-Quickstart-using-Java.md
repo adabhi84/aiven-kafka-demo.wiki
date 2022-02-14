@@ -34,19 +34,22 @@ Now we have created the managed kafka service on aiven platform which is ready t
 **Steps:**
 1. Create and run the producer program using SSL authentication which will publish the json messages to topic.
 
-`
-package com.aiven.kafka.publisher;
+`package com.aiven.kafka.publisher;
+
 import com.google.gson.Gson;
 import org.apache.kafka.clients.producer.KafkaProducer;
 import org.apache.kafka.clients.producer.ProducerRecord;
 import org.apache.kafka.clients.producer.RecordMetadata;
+
 import java.time.ZoneOffset;
 import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Properties;
 import java.util.UUID;
 import java.util.concurrent.Future;
+
 public class Producer {
+
     public static void main(String[] args) {
         Properties props = new Properties();
         props.put("bootstrap.servers", "anant-aiven-demo-macquarie-d507.aivencloud.com:26411");
@@ -76,5 +79,5 @@ public class Producer {
         producer.close();
         System.out.println("Completed");
     }
-}`
-
+}
+`
