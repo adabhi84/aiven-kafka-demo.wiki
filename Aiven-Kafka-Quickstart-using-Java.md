@@ -35,15 +35,10 @@ Now we have created the managed kafka service on aiven platform which is ready t
 1. Create and run the [Producer program](https://github.com/adabhi84/aiven-kafka-demo/blob/main/Producer.java) using SSL authentication which will publish the json message to topic.
 ![image](https://user-images.githubusercontent.com/99628441/153816006-daec1de0-7abc-4bc7-a9d0-068775b8fb22.png)
 2. Once the above program has been run, it would have published the below json message to kafka topic.
-![image](https://user-images.githubusercontent.com/99628441/153816508-248194dd-2958-4f78-86dc-810d5e3fd7bf.png)
-3. Now let's go to aiven web console and check the message.
-4. Navigate to your kafka service and then go to topics tab.
-5. Go and click on **Apache Kafka Rest**(First Menu Item) for your topic from topics list.
-![image](https://user-images.githubusercontent.com/99628441/153816990-077b8158-c9aa-470d-aa83-4bb6f2ae96b9.png)
-6. Now filter the messages by filter criteria. Change the format from binary to json,Max Byte to 1024 and click on Fetch Messages button. In this example we are using specific filter criteria but you can use any filter criteria depends on your use case.
-![image](https://user-images.githubusercontent.com/99628441/153818891-eba3438b-34d1-4109-82a2-14e4d45b7835.png)
-7. Now we can see that message has been published which we can view from aiven web console.
-![image](https://user-images.githubusercontent.com/99628441/153819275-83037f9f-6aa2-4c6f-8736-d5a6eea4a2a8.png)
+![image](https://user-images.githubusercontent.com/99628441/153826390-573ed279-bebf-44d9-a099-7e476ee012f0.png)
+3. Create and run the [Consumer program](https://github.com/adabhi84/aiven-kafka-demo/blob/main/Consumer.java) using SSL authentication which will consume the json messages from topic and dump the details to console.
+![image](https://user-images.githubusercontent.com/99628441/153826645-053937c6-076a-4394-82d6-87e5a207aeb3.png)
+
 
 
 
