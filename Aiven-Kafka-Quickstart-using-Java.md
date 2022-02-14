@@ -27,5 +27,7 @@ Now we have created the managed kafka service on aiven platform which is ready t
 3. You can see the new topic which was created above in the list.
 ![image](https://user-images.githubusercontent.com/99628441/153813262-f24ae858-19a4-483e-ab01-7687b48eae63.png)
 
-
+## How to connect to your Aiven for Apache Kafka service and publish a few messages to topic
+**Pre-requisite:**
+* Keystore (client.keystore.p12) and truststore (client.truststore.jks) are properly created. For details, see [our article on configuring Java SSL to access Kafka](https://developer.aiven.io/docs/products/kafka/howto/keystore-truststore)
 
