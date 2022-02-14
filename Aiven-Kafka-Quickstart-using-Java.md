@@ -36,5 +36,9 @@ Now we have created the managed kafka service on aiven platform which is ready t
 ![image](https://user-images.githubusercontent.com/99628441/153816006-daec1de0-7abc-4bc7-a9d0-068775b8fb22.png)
 2. Once the above program has been run, it would have published the below json message to kafka topic.
 ![image](https://user-images.githubusercontent.com/99628441/153816508-248194dd-2958-4f78-86dc-810d5e3fd7bf.png)
+3. Now let's go to aiven web console and check the message.
+4. Navigate to your kafka service and then go to topics tab.
+5. Go and click on **Apache Kafka Rest** for your topic from topics list.
+![image](https://user-images.githubusercontent.com/99628441/153816990-077b8158-c9aa-470d-aa83-4bb6f2ae96b9.png)
 
 
