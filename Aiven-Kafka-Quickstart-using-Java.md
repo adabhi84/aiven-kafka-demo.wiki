@@ -42,16 +42,29 @@ Now we have created the managed kafka service on aiven platform which is ready t
 ![image](https://user-images.githubusercontent.com/99628441/153831386-f0e7b14c-0763-49e5-8db7-9efb003c9c5a.png)
 
 ## Integrations and Observability
-## Create a new Aiven Grafana Service for observability and metrics monitoring.
-1. Select Grafana as the service type,Service provider,Region,Service Plan and then provide the service name and then click on create service.
-![image](https://user-images.githubusercontent.com/99628441/153833980-f96be327-3a48-41e8-b9b6-7ff9ed28c730.png)
-
 ## Metrics integration from kafka to InfluxDB to Grafana
 1. Go to your kafka service and then go to Metrics tab and then click on Enable Metrics Integration.
 ![image](https://user-images.githubusercontent.com/99628441/153835119-5cf09a9b-e4d6-4832-918f-2991c83a204e.png)
 2. Click on New Service and Select New Influx service from dropdown. Click Continue.
 ![image](https://user-images.githubusercontent.com/99628441/153835360-782aaaac-7d00-452b-9c82-d1f66c600da4.png)
 3. Select Service provider,Region,Service Plan and then provide the service name and then click on create and enable.
+
+## Create a new Aiven Grafana Service for observability and metrics monitoring.
+1. Select Grafana as the service type,Service provider,Region,Service Plan and then provide the service name and then click on create service.
+![image](https://user-images.githubusercontent.com/99628441/153833980-f96be327-3a48-41e8-b9b6-7ff9ed28c730.png)
+
+
+## Set up dashboard in Grafana
+1. Click on the grafana service which was created above.
+2. Click on the Service URI from overview tab.
+3. Copy userid and password from overview tab.
+4. Login to Grafana portal.
+![image](https://user-images.githubusercontent.com/99628441/153836323-7422b687-fdb5-4be4-a67a-4fb9f0e552e3.png)
+5. Now you can see the various metrics of our kafka services.
+![image](https://user-images.githubusercontent.com/99628441/153846060-662e9c8c-fbb0-4bf0-aa8e-659e46ac1bda.png)
+![image](https://user-images.githubusercontent.com/99628441/153846156-c062e5ad-9f4b-4801-bb6a-e4e002aa93f2.png)
+![image](https://user-images.githubusercontent.com/99628441/153846207-843e4825-b6dd-4f42-8854-454c9d0f4bda.png)
+
 
 
 
