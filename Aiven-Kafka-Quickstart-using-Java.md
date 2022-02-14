@@ -32,4 +32,7 @@ Now we have created the managed kafka service on aiven platform which is ready t
 * Keystore (client.keystore.p12) and truststore (client.truststore.jks) are properly created. For details, see [our article on configuring Java SSL to access Kafka](https://developer.aiven.io/docs/products/kafka/howto/keystore-truststore)
 
 **Steps:**
-1. Create and run the [Producer program](https://github.com/adabhi84/aiven-kafka-demo/blob/main/Producer.java) using SSL authentication which will publish the json messages to topic.
+1. Create and run the [Producer program](https://github.com/adabhi84/aiven-kafka-demo/blob/main/Producer.java) using SSL authentication which will publish the json message to topic.
+![image](https://user-images.githubusercontent.com/99628441/153816006-daec1de0-7abc-4bc7-a9d0-068775b8fb22.png)
+2. Once the above program is run, it would have published the below json message to kafka topic.
+
