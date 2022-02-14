@@ -34,8 +34,7 @@ Now we have created the managed kafka service on aiven platform which is ready t
 **Steps:**
 1. Create and run the producer program using SSL authentication which will publish the json messages to topic.
 
-`
-    public static void main(String[] args) {
+`public static void main(String[] args) {
         Properties props = new Properties();
         props.put("bootstrap.servers", "anant-aiven-demo-macquarie-d507.aivencloud.com:26411");
         props.put("security.protocol", "SSL");
