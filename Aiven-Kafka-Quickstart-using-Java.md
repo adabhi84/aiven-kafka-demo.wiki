@@ -3,7 +3,7 @@ This tutorial walk through steps by steps to use Aiven Kafka managed services  a
 # Getting Started
 Aiven services are managed in the [Aiven web console](https://console.aiven.io/) . When you first log in to the console with your email address and password, you will see the Services view, which shows you all the services in the currently selected project.
 
-Create a new Aiven for Apache Kafka service:
+## Create a new Aiven for Apache Kafka service:
 1. Select Kafka as the service type. You can also select the version that you want to use.
 ![image](https://user-images.githubusercontent.com/99628441/153811844-b2d15396-4e68-4afe-a8c6-92368008b048.png)
 2. Select the cloud provider and region that you want to run your service on.
@@ -16,4 +16,16 @@ Create a new Aiven for Apache Kafka service:
 ![image](https://user-images.githubusercontent.com/99628441/153812223-3430a4a6-aa76-40fc-a980-31a6f50ad7b9.png)
 6. While your service is being built, you can visit the Service overview page and see the status change from REBUILDING to RUNNING.
 ![image](https://user-images.githubusercontent.com/99628441/153812496-1618080d-583d-4f9c-aaf8-ea3587f3165a.png)
+
+Now we have created the managed kafka service on aiven platform which is ready to serve us.
+
+## Create a new topic on kafka service which was created above
+1. Click on the kafka service which was created above from service overview page.
+![image](https://user-images.githubusercontent.com/99628441/153812949-6e18fba6-c213-4a3f-bafb-9ef263f556cb.png)
+2. Go to topics tab and provide topic name and click on Add Topic. This will create a topic on kafka cluster with default config.
+![image](https://user-images.githubusercontent.com/99628441/153813082-e2526f67-2dc0-4dd5-915b-10a4c8d38934.png)
+3. You can see the new topic which was created above in the list.
+![image](https://user-images.githubusercontent.com/99628441/153813262-f24ae858-19a4-483e-ab01-7687b48eae63.png)
+
+
 
